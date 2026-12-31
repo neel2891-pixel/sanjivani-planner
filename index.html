@@ -89,7 +89,7 @@
       const isInstalledMode = window.matchMedia("(display-mode: standalone)").matches || params.get("launch") === "1";
 
       if (isInstalledMode) {
-        statusText.textContent = "Sanjivani Planner khul raha hai...";
+        statusText.textContent = "Loading Sanjivani Planner...";
         window.location.replace(APP_URL);
       }
     } else {
